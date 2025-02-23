@@ -72,6 +72,6 @@ Hayır, hesap silme işlemi **geri alınamaz**. Yeni bir hesap oluşturmanız ge
 ---
 
 ### 📌 Daha Fazla Yardım mı Gerekiyor?
-Destek almak için **[Destek Ekibimize](mailto:support@uygulama.com)** ulaşabilirsiniz.
+Destek almak için **[Destek Ekibimize](mailto:support@ubden.com)** ulaşabilirsiniz.
 
 Bu adımları takip ederek **hesabınızı güvenli bir şekilde silebilirsiniz.** 🛑
